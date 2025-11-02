@@ -1,0 +1,21 @@
+{
+  "peers": {
+    "peer1": {
+      "peer_id": "peer1",
+      "name": "山田太郎",
+      "schedules": {
+        "schedule1": {
+          "schedule_id": "schedule1",
+          "start": "2025-11-01T09:00:00Z",
+          "end":   "2025-11-01T12:00:00Z",
+          "remark": "外出（打合せ）"
+        }
+      }
+    },
+    "peer2": {
+      "peer_id": "peer2",
+      "name": "田中花子",
+      "schedules": {}
+    }
+  }
+}
